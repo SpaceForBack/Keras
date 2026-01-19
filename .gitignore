@@ -1,9 +1,15 @@
 BrainTumorDataset/
+data/
+
+*.keras
+*.h5
 
 __pycache__/
 *.pyc
 
+.vscode/
+.idea/
+
 .venv/
 env/
-
-*.keras
+venv/
